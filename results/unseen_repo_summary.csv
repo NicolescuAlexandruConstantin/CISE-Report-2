@@ -1,0 +1,5 @@
+unseen_repo,method,test_prs,top1_hit_rate_pct,mean_utility,mean_pred_turnaround_hrs,mean_workload_gini,peak_single_dev_queue
+apache/kafka,Actual History,792,100.0,0.418,11.59,0.902,42
+apache/kafka,Least-Loaded (Top-K),792,17.05,0.2923,19.91,0.7278,3
+apache/kafka,Greedy ML,792,48.36,0.5699,4.18,0.9903,75
+apache/kafka,ML + NSGA-II,792,40.91,0.4662,10.44,0.8812,18

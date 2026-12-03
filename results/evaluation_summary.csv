@@ -1,0 +1,21 @@
+repo,method,test_prs,top1_hit_rate_pct,mean_utility,mean_pred_turnaround_hrs,mean_workload_gini,peak_single_dev_queue
+apache_arrow,Actual History,444,100.0,0.541,14.6,0.953,42
+apache_arrow,Least-Loaded (Top-K),444,14.41,0.3314,30.69,0.8765,3
+apache_arrow,Greedy ML,444,59.91,0.6464,3.35,0.9952,66
+apache_arrow,ML + NSGA-II,444,43.92,0.5117,20.5,0.9341,15
+getsentry_sentry,Actual History,484,100.0,0.473,6.52,0.8395,28
+getsentry_sentry,Least-Loaded (Top-K),484,14.88,0.4638,8.86,0.6343,2
+getsentry_sentry,Greedy ML,484,18.18,0.7117,1.13,0.986,84
+getsentry_sentry,ML + NSGA-II,484,23.97,0.6323,2.71,0.8969,19
+grafana_grafana,Actual History,488,100.0,0.5176,8.84,0.8961,30
+grafana_grafana,Least-Loaded (Top-K),488,18.03,0.4333,12.48,0.776,2
+grafana_grafana,Greedy ML,488,27.66,0.7457,1.28,0.9902,50
+grafana_grafana,ML + NSGA-II,488,36.27,0.6276,5.29,0.9239,14
+numpy_numpy,Actual History,224,100.0,0.418,24.37,0.9612,11
+numpy_numpy,Least-Loaded (Top-K),224,13.84,0.361,23.43,0.9161,2
+numpy_numpy,Greedy ML,224,22.77,0.6786,1.65,0.9938,21
+numpy_numpy,ML + NSGA-II,224,16.52,0.5547,13.88,0.9674,8
+pola-rs_polars,Actual History,249,100.0,0.4176,19.89,0.976,11
+pola-rs_polars,Least-Loaded (Top-K),249,10.44,0.2832,30.32,0.8788,1
+pola-rs_polars,Greedy ML,249,17.27,0.4903,8.24,0.9855,15
+pola-rs_polars,ML + NSGA-II,249,20.08,0.4204,19.93,0.9374,4

@@ -1,0 +1,13 @@
+pr_number,title,github_url,changed_files,actual_reviewers,greedy_ml_pick,greedy_sim_queue,greedy_dir_prefix,greedy_ext_affinity,nsga2_pick,nsga2_sim_queue,nsga2_dir_prefix,nsga2_ext_affinity,nsga2_matched_actual
+23234,KAFKA-15591: Reject out-of-order first produce request on empty partitions,https://github.com/apache/kafka/pull/23234,8,junrao,chia7712,26,0.969,0.996,Parkerhiphop,1,0.851,0.995,0
+23235,MINOR: Bump LATEST_PRODUCTION to 4.4-IV2 for 4.4.0,https://github.com/apache/kafka/pull/23235,4,"AndrewJSchofield, Parkerhiphop, chia7712, kevin-wu24",chia7712,27,1.0,0.993,AndrewJSchofield,1,0.585,0.996,1
+23241,KAFKA-20901: Enforce cordoned log directories configured with relative paths,https://github.com/apache/kafka/pull/23241,9,mimaison,chia7712,29,1.0,0.723,mingyen066,0,1.0,0.814,0
+23245,KAFKA-20976: Make max records per batch configurable,https://github.com/apache/kafka/pull/23245,21,"AndrewJSchofield, chia7712, kevin-wu24",chia7712,30,0.749,0.997,junrao,0,0.831,1.0,0
+23267,MINOR: Additional cleanup in AlterConfigs,https://github.com/apache/kafka/pull/23267,4,"chia7712, clolov, mimaison",chia7712,36,1.0,0.803,clolov,0,0.0,0.0,1
+23338,KAFKA-20960 - Block ZK-to-KRaft migration finalization until brokers re-register,https://github.com/apache/kafka/pull/23338,5,"kevin-wu24, mumrah",chia7712,36,0.949,0.591,mumrah,0,0.0,0.0,1
+23362,MINOR: Remove quotaConfig() from AbstractKafkaConfig,https://github.com/apache/kafka/pull/23362,3,"chia7712, m1a2st",chia7712,38,0.88,0.986,m1a2st,3,0.88,0.997,1
+23375,KAFKA-21037: Migrate AllocateProducerIdsRequestTest to server module,https://github.com/apache/kafka/pull/23375,2,chia7712,chia7712,44,1.0,0.93,uros-b,1,0.562,0.899,0
+23380,KAFKA-21036: Migrate LeaderEpochFileCacheTest to storage module,https://github.com/apache/kafka/pull/23380,2,"chia7712, m1a2st",chia7712,47,0.802,0.72,AndrewJSchofield,2,0.802,0.629,0
+23383,KAFKA-19339: Move DelayedFetch to server module,https://github.com/apache/kafka/pull/23383,12,chia7712,chia7712,49,0.881,0.76,junrao,1,0.692,0.779,0
+23401,"KAFKA-21006: Migrate AbstractApiVersionsRequestTest, SaslApiVersionsRequestTest,",https://github.com/apache/kafka/pull/23401,4,chia7712,chia7712,57,1.0,0.722,mjsax,1,1.0,0.659,0
+23429,Bound decompressed record size,https://github.com/apache/kafka/pull/23429,41,chia7712,chia7712,43,0.95,0.99,gaurav-narula,0,0.819,0.975,0

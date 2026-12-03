@@ -1,0 +1,29 @@
+# Project datasets and trained models (too large for Git)
+data/
+models/
+*.parquet
+*.pkl
+*.joblib
+
+# Secrets and environment variables
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# PyCharm / JetBrains IDE files
+.idea/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
